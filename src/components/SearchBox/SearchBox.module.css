@@ -1,0 +1,16 @@
+.searchBox {
+  margin-bottom: 24px;
+}
+
+.searchBox label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 320px;
+}
+
+.searchBox input {
+  padding: 8px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+}
